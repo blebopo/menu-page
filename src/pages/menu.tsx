@@ -26,8 +26,8 @@ export default function MenuPage() {
       return true; // show all
     });
 
-    {
-      filteredItems.map((menuItem) => {
+    
+      return filteredItems.map((menuItem) => {
         return(
         <div key={menuItem.id}>
           <MenuItemCard item={menuItem} />
@@ -37,7 +37,7 @@ export default function MenuPage() {
           )}
         </div>)
     });
-    }
+    
   }
 
   return (
